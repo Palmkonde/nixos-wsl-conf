@@ -1,7 +1,7 @@
 { config, pkgs, ... }:
 {
   programs.git = {
-    enables = true;
+    enable = true;
     config = {
        user.name = "Palmkonde";
        user.email = "chitipat.c2548@gmail.com";
