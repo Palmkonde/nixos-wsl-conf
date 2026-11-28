@@ -4,5 +4,6 @@
      neovim
      vim
      gh
+     lazygit
   ];
 }
