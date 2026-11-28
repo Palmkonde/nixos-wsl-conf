@@ -9,10 +9,9 @@
 
 {
   imports = [
-    # include NixOS-WSL modules
-    <nixos-wsl/modules>
+    ./modules/git.nix
+    ./modules/packages.nix
   ];
-
   wsl.enable = true;
   wsl.defaultUser = "palmkonde";
 
@@ -26,11 +25,6 @@
   
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
-  environment.systemPackages = with pkgs; [
-     neovim
-     vim
-     git
-  ];
 
   # clean unused version and saves space
   nix.gc = {
