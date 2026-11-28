@@ -11,6 +11,7 @@
   imports = [
     ./modules/git.nix
     ./modules/packages.nix
+    ./modules/alias.nix
   ];
   wsl.enable = true;
   wsl.defaultUser = "palmkonde";
