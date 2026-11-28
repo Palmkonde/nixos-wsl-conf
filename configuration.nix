@@ -25,12 +25,11 @@
   
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
-
   # clean unused version and saves space
   nix.gc = {
       automatic = true;
-      dates = "weekly";
-      options = "--delete-older-than 14d";
+      dates = "daily";
+      options = "--delete-older-than 5d";
   };
   nix.settings.auto-optimise-store = true;
 }
