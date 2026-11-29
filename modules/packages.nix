@@ -7,5 +7,6 @@
      uv
      stow
      wget
+     claude-code
   ];
 }

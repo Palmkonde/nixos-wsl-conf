@@ -32,4 +32,7 @@
 
   # ld
   programs.nix-ld.enable = true;
+
+  # claude clode
+  nixpkgs.config.allowUnfree = true;
 }
