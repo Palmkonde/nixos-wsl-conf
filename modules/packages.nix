@@ -1,9 +1,9 @@
 {pkgs, ...}:
 {
   environment.systemPackages = with pkgs; [
-     neovim
      vim
      gh
      lazygit
+     uv
   ];
 }
