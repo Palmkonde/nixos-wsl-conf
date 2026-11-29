@@ -8,11 +8,7 @@
 { config, lib, pkgs, ... }:
 
 {
-  imports = [
-    ./modules/git.nix
-    ./modules/packages.nix
-    ./modules/alias.nix
-  ];
+  imports = lib.filter (lib.hasSuffix ".nix") (lib.filesystem.listFilesRecursive ./modules); 
   wsl.enable = true;
   wsl.defaultUser = "palmkonde";
 
