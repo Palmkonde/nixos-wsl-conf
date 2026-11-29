@@ -8,5 +8,6 @@
      stow
      wget
      claude-code
+     nodejs
   ];
 }
