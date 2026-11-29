@@ -5,5 +5,7 @@
      gh
      lazygit
      uv
+     stow
+     wget
   ];
 }
