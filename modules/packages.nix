@@ -9,5 +9,6 @@
      wget
      claude-code
      nodejs
+     yt-dlp
   ];
 }
