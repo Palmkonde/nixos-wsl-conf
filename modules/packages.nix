@@ -7,7 +7,6 @@
      uv
      stow
      wget
-     claude-code
      nodejs
      yt-dlp
      ffmpeg
