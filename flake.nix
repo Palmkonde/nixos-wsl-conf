@@ -10,12 +10,6 @@
   };
 
   outputs = { self, nixpkgs, nixos-wsl, nvf, ... }@inputs: {
-    
-    # packages."x86_64-linux".default = (nvf.lib.neovimConfiguration {
-    #   pkgs = nixpkgs.legacyPackages."x86_64-linux";
-    #   modules = [ modules/nvf.nix ];
-    # }).neovim;
-    
     nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       specialArgs = { inherit inputs; };
