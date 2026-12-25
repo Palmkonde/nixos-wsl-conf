@@ -1,6 +1,6 @@
-{ pkgs, lib, ...}:
+{ ... }:
 {
-    program.nvf = {
+    programs.nvf = {
         enable = true;
 	defaultEditor = true;
 
