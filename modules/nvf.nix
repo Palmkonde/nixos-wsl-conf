@@ -19,5 +19,5 @@
 	    ts.enable = true;
 	    rust.enable = true;
 	};
-    }
+    };
 }
